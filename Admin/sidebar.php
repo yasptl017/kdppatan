@@ -93,6 +93,7 @@
                 <li><a href="manage_ss.php">Student Section</a></li>
                 <li><a href="manage_sgh.php">Student Grade History</a></li>
                 <li><a href="manage_gsp.php">GTU Student Portal</a></li>
+                <li><a href="manage_project_groups.php">Project Groups</a></li>
             </ul>
         </li>
 
