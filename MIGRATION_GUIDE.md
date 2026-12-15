@@ -16,6 +16,20 @@ All migration files are stored in: `f:\Laravel\kdppatan\db\`
 
 ## How to Apply Migrations
 
+### Recommended: Migration Runner page (no manual import)
+1. Upload the new `db/migration_XXX_*.sql` file (with the code) to the server.
+2. Log in to the Admin panel as an **Admin**.
+3. Open `https://kdppatan.ac.in/migrate.php`.
+4. Pending migrations are highlighted; click **Run** on the new one.
+
+`migrate.php` finds every `db/migration_*.sql` file automatically and records what has been applied
+in the `schema_migrations` table, so each file runs only once.
+
+**First time on a server:** every old migration shows as pending, because the runner has no
+history yet. For migrations that were already imported by hand, click **Mark as applied**
+(records them without running). Do **not** click Run on `migration_009` there: it deletes and
+updates attendance rows.
+
 ### Option 1: Manual Import (phpMyAdmin)
 1. Open phpMyAdmin
 2. Select your database `kdpweb`
